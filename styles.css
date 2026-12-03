@@ -75,6 +75,7 @@ img{
 
 @media (max-width: 720px){
   .site-links{ gap: 18px; }
+  .hero-right{ order: -1; justify-content: center; }
 }
 
 /* ---------- HERO ---------- */
@@ -610,3 +611,5 @@ body.warm{ background:var(--bg-warm); color:var(--ink); }
     margin-right: auto;
   }
 }
+
+#projects{ scroll-margin-top: 90px; }
